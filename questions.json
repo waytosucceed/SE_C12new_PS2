@@ -1,0 +1,206 @@
+{
+  "heading": "SE6_Understanding and Simplifying Expressions",
+  "topics": [
+    {
+      "heading": "Understanding and Simplifying Expressions",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Which of the following are the correct terms in this expression: 4x²y − 7xy + 2x − 9"
+    ],
+    "options": [
+      { "text": " 4x²y, 7xy, 2x, 9" },
+      { "text": " x²y, 7xy, 2x, 9" },
+      { "text": " x²y, xy, x, 9" },
+      { "text": " x, y, 4, 7, 2, 9" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "The variables in the expression 3ab² − 4a + 2b − 5:"
+    ],
+    "options": [
+      { "text": " a and b" },
+      { "text": " a only" },
+      { "text": " b only" },
+      { "text": " a, b and b²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "In the term 6x²y³, what is the coefficient?"
+    ],
+    "options": [
+      { "text": " 2" },
+      { "text": " 5" },
+      { "text": " 6" },
+      { "text": " 3" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Combine the like terms: 5y² − 3y + 2y² + y − 4"
+    ],
+    "options": [
+      { "text": " 7y² − 2y + 4" },
+      { "text": " 7y² − 2y – 4" },
+      { "text": " 3y² − 4y − 4" },
+      { "text": " 3y² − 2y − 4" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "What is the constant term in this expression: 7x³ − 2x + 6 − 9x²"
+    ],
+    "options": [
+      { "text": " 6" },
+      { "text": " −2" },
+      { "text": " −9" },
+      { "text": " None" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "What is the coefficient of x² in the expression: −4x² + 2x − 1"
+    ],
+    "options": [
+      { "text": " 4" },
+      { "text": " −4" },
+      { "text": " −1" },
+      { "text": " 2" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Simplify: 4z² − 3y + 2z² + 2y + 9"
+    ],
+    "options": [
+      { "text": "6z² − 5y + 9" },
+      { "text": "3z² − y + 9" },
+      { "text": "3z² − 5y + 9" },
+      { "text": "6z² − y + 9" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which of the following is a monomial?"
+    ],
+    "options": [
+      { "text": " 4x² − 3" },
+      { "text": " x³ + x" },
+      { "text": " 7a²b" },
+      { "text": " x − y" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Increase the power of y in 9xy³ by 2. What is the new term?"
+    ],
+    "options": [
+      { "text": " 9xy⁵" },
+      { "text": " 11xy³" },
+      { "text": " 9xy²" },
+      { "text": " 9x²y⁵" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Which of the following is not a polynomial?"
+    ],
+    "options": [
+      { "text": " 2x² + 5" },
+      { "text": " x⁴ + x³ − 1" },
+      { "text": " 4x³ − 2x" },
+      { "text": " 3x⁻¹ + 7" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Liam and Aria are simplifying these two expressions:<br><b>Expression A:</b> −12x + 5x + y − 7<br><b>Expression B:</b> −14x + 7x + y − 2 − 5<br>Liam says: \"They are the same.\"<br> Aria says: \"They are different.\" Who is correct?"
+    ],
+    "options": [
+      { "text": "Only Liam" },
+      { "text": "Only Aria" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Ethan and Chloe simplify the following expressions:<br><b>Expression A:</b> 6m + 4n − 3m + 2<br><b>Expression B:</b> 2m + 4n + 2 + m<br>Chloe says: \"They are not the same.\"<br> Ethan says: \"They are the same.\" Who is correct?"
+    ],
+    "options": [
+      { "text": "Only Chloe" },
+      { "text": "Only Ethan" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Simplify 5a²b + 4ab − 2a²b:"
+    ],
+    "options": [
+      { "text": "3a²b + 4ab" },
+      { "text": "a²b + 4ab" },
+      { "text": "7a²b + ab" },
+      { "text": "2a²b + 5ab" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Express as a single term: 6p × 7q"
+    ],
+    "options": [
+      { "text": "67pq" },
+      { "text": "13pq" },
+      { "text": "pq" },
+      { "text": "42pq" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Express the following expression as a monomial:<br>3x²y × 2xy"
+    ],
+    "options": [
+      { "text": "6x³y²" },
+      { "text": "6x²y²" },
+      { "text": "5x³y" },
+      { "text": "3x³y²" }
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
